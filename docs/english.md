@@ -1,10 +1,8 @@
 # AI Video Director Kit
 
-[Overview and production example](../README.md) · [Creator reach and sources](reach.md)
+[Project overview](../README.md) · [Creator reach and sources](reach.md)
 
 **Portfolio** · [抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
-
-**Case study.** In episode three of a comedy short, a character sees a hand reach for a weapon. He recoils, notices an egg and laughs. The hand lifts the egg. He rolls away. Cutting the brief laugh would erase the reversal. That kind of editing decision is what the [story guide](../skills/leon-rent/references/play.md) helps creators examine.
 
 Liujiang (六酱) maintains this toolkit for AI-assisted short films. The four skill directories hold production guidance and examples in Chinese. Two standalone tools let you test specific claims from a storyboard or a cut without uploading a project.
 

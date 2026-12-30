@@ -9,28 +9,20 @@
 
 | 作者双平台粉丝 · Followers | 作品播放 · Plays | 《里昂收租记》前四集 · Douyin |
 |:---|:---|:---|
-| **约 9.35 万** · ~93.5K | **5,585.8 万** · 55.86M | **501.8 万** · 5.02M |
+| **约 9.35 万** · ~93.5K | **55,858,028** · 55.86M | **5,017,804** · 5.02M |
 
 <sub>2026-12-29 · Creator reach only. 抖音 55 条导出作品含 8 条自见，加 B 站历史累计。粉丝未去重，四集播放已包含在总数里。[统计口径与逐集数据](docs/reach.md)</sub>
 
-[下载 v0.1.0](https://github.com/liujiang2218931557/ai-video-director-kit/releases/tag/v0.1.0)　·　[一分钟试用](#quickstart)　·　[English](docs/english.md)　·　[反馈与复现](https://github.com/liujiang2218931557/ai-video-director-kit/issues/new/choose)
+[下载工具包 · Download](https://github.com/liujiang2218931557/ai-video-director-kit/releases/latest)　·　[一分钟试用](#quickstart)　·　[English](docs/english.md)　·　[反馈与复现](https://github.com/liujiang2218931557/ai-video-director-kit/issues/new/choose)
 
-## 《里昂收租记》第三集，为什么一颗蛋要拍三次反应？
+## 从你正在做的事开始
 
-里昂伸手摸向腰间。城主以为他要掏枪，整个人缩回椅背。
-
-看清是颗金蛋，城主笑了两声。
-
-里昂刚把蛋举起来，城主转身就滚。
-
-**最容易被剪掉的是中间那两声笑。** 要是城主从头怕到尾，观众只看见他躲了一下。让他先放心，下一次抬手才能把笑点打回来。
-
-| 制作时遇到的问题 | 直接看这里 |
+| 我想做什么 | 从哪里开始 |
 |---|---|
-| 台词都对，怎么还是不好笑？ | [先看漏掉了谁的反应](skills/leon-rent/references/play.md) |
-| 一刀切过去，观众来不及看懂 | [遮住结果，检查切点](docs/cut.md) |
-| 人已经到桥头了，下一镜还在重复交代 | [用下面的文本样例跑一次检查](#quickstart) |
-| 动作节奏正确，人物走路却在滑 | [逐帧核对承重、落脚与交接](skills/leon-rent/references/happywan-walk.md) |
+| 拿一段自己的故事试分镜 | [按任务选一个入口](skills/video-by-task/SKILL.md) |
+| 检查前后两镜有没有把同一个动作演两遍 | [运行本地检查](#quickstart) |
+| 看片时感觉切太快，想找出哪一拍没看清 | [遮住结果，检查切点](docs/cut.md) |
+| 改一版已经剪好的片子，保住选定的表演和原声 | [接着上一版改](skills/ai-video-director-codex/references/4_剪辑/接着上一版改.md) |
 
 <a id="quickstart"></a>
 
