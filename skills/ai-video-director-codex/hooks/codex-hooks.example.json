@@ -1,0 +1,30 @@
+{
+  "description": "Optional local checks. Replace placeholders with absolute paths and limit the scan to a dedicated folder.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B \"<SKILL_DIR>/hooks/prompt_selfcheck_codex.py\" post --root \"<REVIEW_DIR>\" --state-dir \"<STATE_DIR>\"",
+            "timeout": 15,
+            "additionalContextLimit": 20000
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B \"<SKILL_DIR>/hooks/prompt_selfcheck_codex.py\" compact",
+            "timeout": 15,
+            "additionalContextLimit": 3000
+          }
+        ]
+      }
+    ]
+  }
+}

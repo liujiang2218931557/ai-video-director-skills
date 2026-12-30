@@ -1,0 +1,4 @@
+interface:
+  display_name: "创作者的视频创作与制作"
+  short_description: "跨项目按任务选读，聊创意先看画面，做片再核对原件、镜头与交付"
+  default_prompt: "用 $video-by-task 接这次视频任务，保留拍板内容，只查当前环节。"

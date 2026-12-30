@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.state/
+.env*
+*.log
+*.mp4
+*.mov
+*.wav
+*.zip
+.venv/
+.DS_Store
