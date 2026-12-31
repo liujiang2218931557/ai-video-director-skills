@@ -1,91 +1,81 @@
 # AI Video Director Skills
-### 5,585 万真实播放实战验证的 AI 视频导演 Skill · 短剧与漫剧分镜、镜头衔接、离线审片工具
+### AI 视频导演 Skill · 短剧与漫剧分镜、镜头衔接、省略剪辑与离线审片工具
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Real_Views-55.86M%2B-ff4d4f?style=for-the-badge" alt="55.86M+ Real Views">
-  <img src="https://img.shields.io/badge/Top_Single_Video-8.39M-fa8c16?style=for-the-badge" alt="Top Single Video 8.39M">
-  <img src="https://img.shields.io/badge/Offline_Checks-0_API_Cost-52c41a?style=for-the-badge" alt="0 API Cost Offline Checks">
-  <img src="https://img.shields.io/badge/Models-Kling_%7C_Seedance_%7C_HappyWan-1677ff?style=for-the-badge" alt="Kling Seedance HappyWan">
-  <img src="https://img.shields.io/badge/Agents-Codex_%7C_Cursor_%7C_Antigravity-722ed1?style=for-the-badge" alt="Codex Cursor Antigravity">
+  <img src="https://img.shields.io/badge/Verified_Plays-55.86M-2f54eb?style=flat-square" alt="55.86M Verified Plays">
+  <img src="https://img.shields.io/badge/Offline_Checks-Python_%2B_FFmpeg_(0_API)-389e0d?style=flat-square" alt="Offline Checks Python + FFmpeg">
+  <img src="https://img.shields.io/badge/Models-Kling_%7C_Seedance_%7C_HappyWan-595959?style=flat-square" alt="Kling Seedance HappyWan">
+  <img src="https://img.shields.io/badge/Agents-Codex_%7C_Cursor_%7C_Antigravity-595959?style=flat-square" alt="Codex Cursor Antigravity">
 </p>
 
-> **⚡ 10 秒速览（给创作者 & AI 助手评估）**
->
-> 市面上绝大多数开源 AI 视频 Skill 只是没经过真实观众留存检验的“提示词作文模板”。**本项目由全网 5,585 万+ 播放、单条最高 838.8 万的实战 AI 短片导演直接沉淀**：
-> 1. **有真实可查的千万级播放背书**：抖音 + B 站累计 **55,858,028** 播放，置顶三条 **838.8 万 / 756.9 万 / 312.9 万**，连载《里昂收租记》前四集 **5,017,804** 播放（全部附原主页截图与逐集口径 [`docs/reach.md`](docs/reach.md)）。
-> 2. **每条规则都写着真实帧号与剪辑尸检**：不讲空洞影视理论，直接针对 AI 视频最致命的 4 个翻车点——**动作跨镜重演**、**甩镜重影穿帮（第 252–257 帧）**、**切点全对但脚底滑步**、**反打切太早观众没看清**。
-> 3. **真代码 + 0 API 费用离线跑通**：自带 Python 分镜连贯扫描器（自动标出 `[省略]` 冗余镜头）、FFmpeg 帧级遮罩审片脚本（`first_view.py`）与 5 项本地单元测试，拉下来 10 秒可复现，不绑任何收费平台。
-> 4. **多模型 + 多宿主原生兼容**：覆盖 **可灵 Kling / 即梦 Seedance / HappyWan**，标准 `SKILL.md` 结构，直接适配 **Codex、Cursor、Antigravity** 及任意支持 Agent Skills 的 AI 助手。
+一套从真实爆款短片生产中沉淀的 AI 视频导演 Agent Skills（标准 `SKILL.md`，包含 4 个模块与 14 个本地 Python / FFmpeg 工具）。面向 **可灵 Kling、即梦 Seedance、HappyWan** 的分镜设计、动势衔接、省略剪辑与帧级审片；适配 **Codex、Cursor、Antigravity** 及任意支持 `SKILL.md` 的 AI 助手。本地文字检查与剪辑校验均无需 API 密钥或模型额度。
 
-**55.86M+ real views battle-tested AI Video Director Skills (`SKILL.md`)** · Storyboard short dramas and motion comics for Kling, Seedance & HappyWan, catch redundant actions locally with Python (zero API cost), and audit cuts frame by frame with FFmpeg. [English quick start](docs/english.md)
+**AI video director skills (`SKILL.md`)** backed by **55.86M+ real plays** · Storyboard short dramas and motion comics for Kling, Seedance & HappyWan, catch redundant actions across cuts locally with Python (zero API cost), and inspect shot timing frame by frame with FFmpeg. [English quick start](docs/english.md)
 
 **六酱 × ChatGPT × Gemini（哈基米）** · 人机共创 / Co-created by Liujiang, ChatGPT and Gemini (Hakimi)
+
+## 创作者实战数据 · Verified Creator Reach（2026-12-29）
+
+| 指标 | 数据 | 口径说明 |
+|:---|:---|:---|
+| **双平台累计作品播放** | **55,858,028（5,585.8 万）** | 抖音 55 条导出作品（50,215,405）+ B 站历史累计（5,642,623） |
+| **抖音三条置顶作品** | **312.9 万 / 756.9 万 / 838.8 万** | 主页粉丝 8.1 万，获赞 198.4 万（2026-12-31 原图裁切） |
+| **《里昂收租记》前四集（抖音）** | **5,017,804（501.8 万）** | 第 1 集 `1,170,543` · 第 2 集 `3,092,872` · 第 3 集 `594,266` · 第 4 集 `160,123` |
+| **双平台粉丝合计** | **约 9.35 万** | 抖音约 8.04 万 + B 站 13,107（未跨平台去重） |
+
+<sub>以上为创作者本人公开作品数据，不代表工具包下载量；置顶截图与 12 月 29 日导出分别统计、不重复相加。完整口径与逐集记录见 [docs/reach.md](docs/reach.md)。</sub>
 
 <p align="center">
   <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-pinned.png" width="733" alt="六酱的三条抖音置顶作品，从左到右播放量为 312.9 万、756.9 万、838.8 万"></a><br>
   <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-profile.png" width="390" alt="六酱的抖音主页，粉丝 8.1 万，获赞 198.4 万"></a>
 </p>
 
-<p align="center"><strong>Douyin · 3.129M / 7.569M / 8.388M plays</strong> · 81K followers · 1.984M likes<br>
-<sub>抖音主页原图裁切 · 2026-12-31 收到 · 播放量按左至右排列</sub></p>
+**六酱的作品主页** · [抖音号 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站「天不生我六酱」](https://space.bilibili.com/414616291) · [下载工具包](https://github.com/liujiang2218931557/ai-video-director-skills/releases/latest) · [一分钟本地实测](#quickstart) · [English](docs/english.md) · [反馈与复现](https://github.com/liujiang2218931557/ai-video-director-skills/issues/new/choose)
 
-**六酱的作品** · [抖音号 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站「天不生我六酱」](https://space.bilibili.com/414616291) · [完整统计口径与逐集数据](docs/reach.md)
+## 核心心法：4 条不随视频模型换代失效的导演第一性原理
 
-### 2026-12-29 · 真实播放战绩 · Verified Creator Reach
+视频模型的语法和参数每隔几个月就会迭代，但决定一条片子好不好看的底层判断不变。这套 Skill 的核心是将实战提炼出的 4 条判断公理写入 [导演核心手册](skills/ai-video-director-codex/SKILL.md)，并配套离线脚本落地校验：
 
-| 作者双平台粉丝 · Followers | 累计作品播放 · Total Plays | 单条置顶最高 · Top Video | 《里昂收租记》前四集 · Douyin |
-|:---|:---|:---|:---|
-| **约 9.35 万** · ~93.5K | **55,858,028** · 55.86M | **838.8 万** · 8.388M | **5,017,804** · 5.02M |
-
-<sub>抖音 55 条导出作品含 8 条自见，加 B 站历史累计。粉丝未去重，置顶截图及四集数据不另加。[统计口径与逐集明细见 docs/reach.md](docs/reach.md)</sub>
-
-[下载工具包 · Download](https://github.com/liujiang2218931557/ai-video-director-skills/releases/latest)　·　[一分钟本地实测](#quickstart)　·　[English](docs/english.md)　·　[反馈与复现](https://github.com/liujiang2218931557/ai-video-director-skills/issues/new/choose)
-
-## 为什么和市面常见 AI 视频 Skill 不一样？
-
-| 维度 | 常见开源视频提示词 Skill | 本项目（AI Video Director Skills） |
-|---|---|---|
-| **底层护城河** | 依赖单版本模型语法模板，模型升级就过时 | **写的是导演第一性原理**：从观众预期与画面信息差往回推，换什么视频模型都不过时 |
-| **实战验证** | 纸上谈兵堆提示词，鲜有公开爆款验证 | **5,585 万真实播放实战验证**（单条 838.8 万，连载单集 309 万），公开可核验 |
-| **解决的真问题** | 只管单条提示词辞藻，不管前后镜头怎么剪 | 专治 AI 短剧 4 大顽疾：**动作演两遍、越轴跳戏、反打太快没看清、脚底滑步穿帮** |
-| **可复现工程闭环** | 纯 Markdown 文档，全靠烧钱盲抽验证 | **0 API 费用 Python 本地扫描器** + **FFmpeg 帧级遮罩审片** + **5 项单元测试全绿** |
-| **模型与宿主** | 常绑死单一平台或收费聚合 API 网关 | 覆盖 **可灵 Kling / 即梦 Seedance / HappyWan**；标准 `SKILL.md` 适配 **Codex / Cursor / Antigravity / 任意 Agent** |
-
-## 核心心法：4 条换什么视频模型都不过时的导演第一性原理
-
-视频生成模型半年一换代，死背“万能关键词”和某版本 `@图1` 模板很快会失效。这套 Skill 真正的核心，是把千万播放实战压榨出的 4 条底层判断公理写进了 [导演核心手册](skills/ai-video-director-codex/SKILL.md) 与离线工具里：
-
-1. **两条总根（一切排错的起点）**
+1. **两条总根（排错起点）**
    > **「模型每次只能看到这次送入的条件，观众只知道画面和声音已经透露的事。」**
-   不靠死记几百条防坑禁令。碰到新模型、新翻车，从这两条根倒推——就能立刻定位到底是输入条件漏了状态，还是画面没给观众足够信息。
+   不依赖死记数百条静态禁令；遇到新模型或画面偏离时，从输入条件和观众信息差两端倒推原因。
 2. **遮住下一拍，验这一刀凭什么现在切**（见 [镜头如何创造信息](skills/ai-video-director-codex/references/3_分镜/镜头如何创造信息.md)）
    > **「重头戏排时间前，先遮住下一拍，只凭眼前声画看观众有没有机会产生你要的期待。」**
-   本仓库自带的 `first_view.py` 不是普通截屏脚本，它就是为了把这条原理做成物理强制——遮住结果，让你像第一次看片的路人一样验切点。
-3. **省略剪辑的真正分寸**（见 [快慢、动势与省略剪辑](skills/ai-video-director-codex/references/3_分镜/镜头手法.md)）
+   仓库内的 `first_view.py` 用来在物理上强制执行这条原则——截断后果画面，按第一次看片的视角核对切点。
+3. **省略剪辑的分寸**（见 [快慢、动势与省略剪辑](skills/ai-video-director-codex/references/3_分镜/镜头手法.md)）
    > **「观众补得上、又没等着看这段过程，才从起因直接跳到新状态；观众猜得到、却正想亲眼看，就必须留住它。」**
-   不是机械地“删过程、求快节奏”。有些瞬间观众早就猜到结果，但偏偏正等着亲眼看那一下（比如反派踩坑、主角回头）——能分清这两者，才算真会剪片。
+   区分为省时间该删的过渡，与观众正期待目睹的兑现瞬间。
 4. **顺读找掉队，倒查留铺垫，跨刀接住同一股劲**
-   先顺着看找到第一处跟丢、等空或没听完的地方；再从最想看的结果倒查，哪一镜把促成它的变化拍清楚了。连续动作跨刀接住同一股动势，故意断开时必须清楚换来了什么。
+   先顺着看找到第一处跟丢、等空或没听完的地方；再从结果倒查哪一镜把变化拍清楚了。连续动作跨切点承接同一股动势，刻意断开时明确交换到的效果。
 
-## 实拍闭环：从 501 万连载里长出来的剪辑规则
+## 技术路线差异
 
-这套 Skill 不是凭空写的，下面每条规则都直接对应《里昂收租记》（前四集累计 **5,017,804** 播放：第 1 集 117 万 / 第 2 集 309 万 / 第 3 集 59.4 万 / 第 4 集 16 万）的真实修片现场：
+| 维度 | 传统单镜提示词思路 | 本工具包（导演判断 + 离线校验闭环） |
+|---|---|---|
+| **关注重心** | 单条提示词的画质、光影与镜头词堆砌 | 跨镜头的信息传递、空间站位、动作连贯与观众期待 |
+| **验证方式** | 提交生成后凭体感抽卡试错 | **0 API 费用 Python 本地扫描**（检出动作跨镜重演）+ **FFmpeg 帧级遮罩审片** + 单元测试 |
+| **经验沉淀** | 通用规则或单版本模型语法表 | 绑定真实项目帧级复盘（含保留意外与撤稿案例），按模型换代仍可复用 |
+| **平台耦合** | 常绑定特定 API 网关或单一客户端 | 纯本地文档与开源脚本，适配 Kling / Seedance / HappyWan 及标准 `SKILL.md` 宿主 |
 
-- **[第三集 · 甩镜里多出一个人（精确到第 252–257 帧）](skills/leon-rent/references/edit.md)**：开头油画里的人跟着喊，六酱觉得好笑就留着；后面甩镜同一个人出现两次，才精准剪掉第 252–257 帧。**逗笑观众的意外 vs 让人认错位置的穿帮，处理原则完全不同。**
-- **[第四集 · 12 个切点全对，提包的人怎么还在滑？](skills/leon-rent/references/happywan-walk.md)**：码头试拍 12 个切点与参考最多差 1 帧，但盯着鞋底和地上一条缝看，脚踩实之后地缝还在移动。这段直接撤掉，排查法固化进 Skill 给下一条片子避坑。
-- **[对峙那一刀 · 切之前，观众已经在等谁了？](docs/cut.md)**：第一版观众还没看清两人开始对峙，反打就切完了。后来让一方先抬手起势，用 `first_view.py` 遮住结果确认观众开始期待对手反应再切。
+## 实拍案例：从《里昂收租记》里沉淀的剪辑排查
+
+以下问题均来自《里昂收租记》（前四集累计 **5,017,804** 播放）的真实修片记录：
+
+- **[第三集 · 甩镜里多出一个人（第 252–257 帧）](skills/leon-rent/references/edit.md)**：开头油画里的人物跟着喊，效果好笑便予以保留；后段甩镜时同一角色重复出现造成位置混淆，精准剪去第 252–257 帧。喜剧意外与空间穿帮适用不同取舍标准。
+- **[第四集 · 12 个切点误差 ≤1 帧，提包的人怎么还在滑？](skills/leon-rent/references/happywan-walk.md)**：码头试拍 12 个切点全部对准参考节奏，但盯着鞋底与地面缝隙核查时发现落脚后地缝仍在位移。该段最终撤回，排查方法保留在 Skill 中。
+- **[对峙反打 · 切之前，观众已经在等谁了？](docs/cut.md)**：初版在观众尚未建立“双方对峙”认知前就切了反打；修订版先给出一侧抬手起势，用 `first_view.py` 遮住后续画面确认预期建立后再切。
 
 <a id="quickstart"></a>
 
 ## 一分钟本地实测 · Quick start（0 API 费用）
 
-克隆或解压后，在仓库根目录直接运行。文字检查只需 Python 3.10+，**无需任何 API Key 或模型额度**：
+解压或克隆后，在仓库根目录运行。文字连贯检查仅需 Python 3.10+，无需 API 密钥或模型额度：
 
 ~~~sh
 python -X utf8 -B skills/ai-video-director-codex/hooks/prompt_selfcheck_codex.py scan examples/continuity.txt
 ~~~
 
-**真实终端输出**（自动抓出前后镜把同一个动作演两遍的冗余切点）：
+实跑终端输出（检出跨镜重复演出同一个动作的位置）：
 
 ~~~text
 [Codex 自检] examples/continuity.txt
@@ -93,7 +83,7 @@ python -X utf8 -B skills/ai-video-director-codex/hooks/prompt_selfcheck_codex.py
 [省略] 镜头1→2「跑到桥头」接「已经站在桥头」。若想跳过路程，前镜收在动身或决定，后镜直接给新处境。若抵达有戏，保留它，核下一镜是否接着发生新变化。
 ~~~
 
-[样本](examples/continuity.txt)里女孩先「跑到桥头」，切过去又「已经站在桥头」。如果戏在于她要拦谁，上一镜只拍她听见汽笛冲出去；要是她好不容易跑到，留住抵达、把下一镜交给她的反应。程序只标出值得看的两行，剪不剪永远由导演拍板。
+[样本](examples/continuity.txt)中女孩先「跑到桥头」，切过去又「已经站在桥头」。若戏点在于她要拦谁，前镜收在听见汽笛冲出去即可；若艰难抵达本身有戏，则留住抵达、把下一镜交给反应。脚本只负责标出值得复核的两行，剪辑决定由创作者掌握。
 
 ## 从你正在做的事开始
 
@@ -108,31 +98,31 @@ python -X utf8 -B skills/ai-video-director-codex/hooks/prompt_selfcheck_codex.py
 
 ## 让 AI 助手试一次
 
-在你的 AI 助手（Codex / Cursor / Antigravity 等）里打开仓库目录，先让它读 [video-by-task](skills/video-by-task/SKILL.md)，然后直接问它：
+在 AI 助手（Codex / Cursor / Antigravity 等）中打开仓库目录，先让它读 [video-by-task](skills/video-by-task/SKILL.md)，然后提问：
 
 > 用 video-by-task 看 examples/continuity.txt。一次让观众担心她赶不上，一次让观众好奇她在拦谁。两版分别说清楚你省了哪段、把时间留给了谁。只讨论文本，不生成视频。
 
-### 通过 Skills CLI 一键安装（推荐）
+### 通过 Skills CLI 安装
 
-需要 [Vercel Skills CLI](https://github.com/vercel-labs/skills) 和 Node.js 22.20+。第一行查看四个模块，第二行安装到当前项目（同名技能请先备份；只想本地跑 Python 示例可跳过）：
+需 [Vercel Skills CLI](https://github.com/vercel-labs/skills) 和 Node.js 22.20+。第一行查看四个模块，第二行复制到当前项目（遇到同名技能先备份；仅试用本地脚本可跳过）：
 
 ~~~sh
 npx skills@1.13.1 add liujiang2218931557/ai-video-director-skills --list
 npx skills@1.13.1 add liujiang2218931557/ai-video-director-skills -a codex -p --skill "*" --copy
 ~~~
 
-安装后从 `$video-by-task` 开始，具体分镜与剪辑问题可点名 `$ai-video-director-codex`。纯讨论和文字试排不触发生图、投稿或扣费。
+安装后从 `$video-by-task` 开始，具体技术问题可点名 `$ai-video-director-codex`。纯讨论与文字试排不触发生图、投稿或扣费。
 
 ### 手动安装（通用：Cursor / Antigravity / 其他支持 `SKILL.md` 的助手）
 
-将 `skills/` 下需要的模块（保留目录名与相邻关系）复制到宿主技能目录（如 `.agents/skills/`、`.codex/skills/` 等），用前备份旧版。也可直接让能读本地文件的助手从对应 `SKILL.md` 入口开始：
+将 `skills/` 下需要的模块（保留目录名与相邻关系）复制到宿主技能目录（如 `.agents/skills/`、`.codex/skills/` 等），用前备份旧版；也可直接让支持读取本地文件的助手从对应 `SKILL.md` 开始：
 
 | 模块 | 使用场景 |
 |---|---|
-| [video-by-task](skills/video-by-task/SKILL.md) | **推荐入口**，与导演模块一起装，按当前环节选读，减少重复加载上下文 |
-| [ai-video-director-codex](skills/ai-video-director-codex/SKILL.md) | **核心导演模块**：从剧本到交付，含检查脚本、白模、剪辑和复盘 |
-| [ai-video-story-cases](skills/ai-video-story-cases/SKILL.md) | 可选的编剧对照案例，讲为什么改、换个场景是否还成立 |
-| [leon-rent](skills/leon-rent/SKILL.md) | 可选的单项目实战案例（《里昂收租记》），示范如何维护连载创作决定 |
+| [video-by-task](skills/video-by-task/SKILL.md) | **推荐入口**，与导演模块一起装，按当前环节选读，减少上下文冗余 |
+| [ai-video-director-codex](skills/ai-video-director-codex/SKILL.md) | **核心导演模块**：剧本、分镜、白模、剪辑、复盘与离线检查脚本 |
+| [ai-video-story-cases](skills/ai-video-story-cases/SKILL.md) | 可选的编剧对照案例，说明改动原因与适用边界 |
+| [leon-rent](skills/leon-rent/SKILL.md) | 可选的单项目实战案例（《里昂收租记》），仅在研究连载决策维护时启用 |
 
 ## 离线视频审片工具 · FFmpeg & Python
 
@@ -142,7 +132,7 @@ npx skills@1.13.1 add liujiang2218931557/ai-video-director-skills -a codex -p --
 python -B skills/ai-video-director-codex/scripts/first_view.py source.mp4 before.mp4 --start 72 --before 144
 ~~~
 
-截取第 72 至 143 帧（零起算），仅接受恒定帧率片段，默认保留首条音轨（另有 `--mute`）。完整参数见[脚本说明](skills/ai-video-director-codex/references/脚本用法.md)，图像分析可选依赖通过 `python -m pip install -r requirements.txt` 安装。
+截取第 72 至 143 帧（零起算），仅接受恒定帧率片段，默认保留首条音轨（另有 `--mute`）。仓库内还包含 `cut_check.py`、`find_flash_frames.py`、`beat_cut.py`、`rebuild_from_cut.py`、`pixel_previz` 等离线工具，完整说明见[脚本用法](skills/ai-video-director-codex/references/脚本用法.md)，图像分析可选依赖通过 `python -m pip install -r requirements.txt` 安装。
 
 <details>
 <summary>环境要求、安全边界与脚本须知（点击展开）</summary>
@@ -162,15 +152,15 @@ python -B skills/ai-video-director-codex/scripts/first_view.py source.mp4 before
 python -X utf8 -B -m unittest discover -s tests -v
 ~~~
 
-安装 FFmpeg、ffprobe 后 5 项测试全部运行验证（未安装时首看截断测试会自动跳过）。欢迎提交最小复现，尤其是程序误报但你认为该保留的剪法。
+安装 FFmpeg、ffprobe 后 5 项测试全部运行验证（未安装时首看截断测试自动跳过）。欢迎提交最小复现，尤其是程序误报但你认为该保留的剪法。
 
 ## 这套工具是怎么一起做出来的
 
-**六酱**发起并维护这个项目，主导导演方法的设计，在 5,585 万+ 播放的真实作品拍摄和剪辑中验证每次改动，决定哪些实战经验值得写进 Skill。
+**六酱**发起并维护这个项目，主导导演方法设计，在 5,585 万+ 播放的真实作品拍摄与剪辑中验证每次改动，决定哪些实战经验值得沉淀进 Skill。
 
-**ChatGPT** 与 **Codex** 参与分镜共创、改片复盘，协助把实战经验整理成可复用的判断方法，并开发离线检查脚本、单元测试与打包发布流程。
+**ChatGPT** 与 **Codex** 参与分镜共创、改片复盘，协助将实战经验抽象为可复用的判断方法，并开发离线检查脚本、单元测试与打包发布流程。
 
-**Gemini（哈基米）** 参与喜剧脑洞发疯、跨模型剧本碰撞、留存数据复盘与开源定位打磨，和六酱一起挑刺拆台、把“好笑和顺眼”落地成能直接进片子的具体招数。
+**Gemini（哈基米）** 参与剧本创意碰撞、喜剧节奏设计、留存数据复盘与开源文档结构梳理。
 
 ## 授权
 
