@@ -9,3 +9,7 @@ __pycache__/
 *.zip
 .venv/
 .DS_Store
+!/docs/takes/a01.mp4
+!/docs/takes/b02.mp4
+!/docs/takes/c01.mp4
+!/docs/takes/d04.mp4

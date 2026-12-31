@@ -1,7 +1,7 @@
 # AI Video Director Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Verified_Plays-55.86M-2f54eb?style=flat-square" alt="55.86M Verified Plays">
+  <img src="https://img.shields.io/badge/Creator_Plays-55.86M-2f54eb?style=flat-square" alt="55.86M Creator Plays">
   <img src="https://img.shields.io/badge/Offline_Checks-Python_%2B_FFmpeg_(0_API)-389e0d?style=flat-square" alt="Offline Checks Python + FFmpeg">
   <img src="https://img.shields.io/badge/Models-Kling_%7C_Seedance_%7C_HappyWan-595959?style=flat-square" alt="Kling Seedance HappyWan">
   <img src="https://img.shields.io/badge/Agents-Codex_%7C_Cursor_%7C_Antigravity-595959?style=flat-square" alt="Codex Cursor Antigravity">
@@ -13,7 +13,9 @@ A production-tested suite of four Agent Skills (`SKILL.md`) and 14 offline Pytho
 
 **Creator portfolio** · [六酱 on Douyin · ID 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [Bilibili · 天不生我六酱](https://space.bilibili.com/414616291)
 
-## Verified Creator Reach (as of 2026-12-29)
+[Four A/B clips](takes.md) · [Kling field guide in Chinese](../skills/ai-video-director-codex/references/3_分镜/Kling.md)
+
+## Creator Reach (as of 2026-12-29)
 
 | Metric | Figure | Scope |
 |:---|:---|:---|
@@ -22,7 +24,7 @@ A production-tested suite of four Agent Skills (`SKILL.md`) and 14 offline Pytho
 | ***Leon Collects Rent* Ep 1–4 (Douyin)** | **5,017,804 (5.02M)** | Ep 1 `1,170,543` · Ep 2 `3,092,872` · Ep 3 `594,266` · Ep 4 `160,123` |
 | **Combined Followers** | **~93.5K** | Douyin ~80.4K + Bilibili 13,107 (not deduplicated) |
 
-<sub>Figures measure the creator's public productions, not toolkit downloads. Full breakdown and screenshots in [reach.md](reach.md) and [README.md](../README.md).</sub>
+<sub>Creator-reported totals include 47 public and eight visibility-restricted Douyin videos. These figures describe the creator’s audience. Full breakdown and screenshots in [reach.md](reach.md) and [README.md](../README.md).</sub>
 
 ## Core Philosophy: 4 Model-Agnostic Directing First Principles
 
@@ -41,6 +43,20 @@ Video generation syntax changes every few months; directing fundamentals do not.
 | **Verification** | Spend generation credits on trial and error | **0 API cost Python continuity scanner** + **FFmpeg frame-accurate cut auditor** + 5 unit tests |
 | **Source of rules** | Generic style templates | Frame-level production postmortems (e.g., removing frames 252–257 ghosting; rejecting foot-sliding takes) |
 | **Portability** | Often coupled to one paid API gateway | Plain local Markdown & Python scripts; works with Kling, Seedance, HappyWan & any `SKILL.md` host |
+
+## Which take made the cut?
+
+The same character waves in both takes. Which driver actually has to brake? On the left, CJ stays on the sidewalk. On the right, the edit puts us inside the car as he steps into its path.
+
+[![Two possible positions for CJ, seen from the sidewalk and from the car](takes/c01.jpg)](takes.md#c01)
+
+[All four clips and edit notes](takes.md) · [Bullet time](takes.md#a01) · [Rotation in a kick](takes.md#b02) · [Skipping the walk](takes.md#c01) · [A more focused flashback](takes.md#d04)
+
+For side-by-side playback or frame stepping, extract the [full release ZIP](https://github.com/liujiang2218931557/ai-video-director-skills/releases/latest) and open `docs/takes/index.html`. All four clips are silent. Installing only the skills via CLI omits the portfolio clips.
+
+## Kling workflow
+
+[The Chinese guide](../skills/ai-video-director-codex/references/3_分镜/Kling.md) covers scene descriptions, storyboard timing, visual references and targeted retakes. Compare a [single scene brief](../skills/ai-video-director-codex/examples/kling-scene.txt) with a [three-shot version](../skills/ai-video-director-codex/examples/kling-shots.txt). Both briefs are text exercises. The local checker recognizes Kling and checks explicit timing where available. It cannot verify reference bindings or generate footage.
 
 ## Install the four Agent Skills (Codex / Cursor / Antigravity / Any `SKILL.md` Host)
 
@@ -91,7 +107,7 @@ Open the repo with any local coding agent (Codex, Cursor, Antigravity, etc.) and
 python -X utf8 -B -m unittest discover -s tests -v
 ~~~
 
-All 5 tests run when `FFmpeg` and `ffprobe` are installed (the frame test skips automatically if unavailable). Optional tools for image analysis use the packages in [requirements.txt](../requirements.txt). The separate Windows image helper calls Codex CLI and can send inputs externally; neither demo calls that helper.
+All 7 tests run when `FFmpeg` and `ffprobe` are installed (the frame test skips automatically if unavailable). Optional tools for image analysis use the packages in [requirements.txt](../requirements.txt). The separate Windows image helper calls Codex CLI and can send inputs externally; neither demo calls that helper.
 
 ## Creative credits
 
@@ -110,6 +126,6 @@ Please credit the project maintainer, 六酱 (Liujiang).
 | Code, scripts, tests, configuration examples, hooks and executable code blocks in documentation | [GNU GPL version 3 only](../LICENSE) (`GPL-3.0-only`) |
 | Original documentation, including original prose in the README and SKILL.md files | [Creative Commons Attribution-ShareAlike 4.0 International](../LICENSES/CC-BY-SA-4.0.txt) (`CC-BY-SA-4.0`) |
 
-The [profile screenshot](douyin-profile.png) and [video cover screenshot](douyin-pinned.png) are displayed solely to identify the creator’s portfolio. Both are excluded from these licenses. All rights in those images remain with their respective holders.
+The [profile screenshot](douyin-profile.png) and [video cover screenshot](douyin-pinned.png) are displayed solely to identify the creator’s portfolio. These screenshots, the [four silent comparisons and their preview frames](takes.md) are excluded from both licenses. All rights in those visuals remain with their respective holders.
 
-These licenses apply only to material the licensor is entitled to license. License texts retain their own terms. No rights to third-party franchises, names, characters, logos, excerpts, software, fonts, models or media are granted. The repository includes no project footage, service credentials or access to third-party models.
+These licenses apply only to material the licensor is entitled to license. License texts retain their own terms. No rights to third-party franchises, names, characters, logos, excerpts, software, fonts, models or media are granted. The repository includes no full source footage, service credentials or access to third-party models.

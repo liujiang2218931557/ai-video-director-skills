@@ -3,6 +3,7 @@
 ## 资产和生成
 先核实本镜用哪张脸、哪套衣服和哪一侧背景。场景改角度带上同一母图。把人物身份、镜位、动作时钟和声音分别交给真正能控制它的输入。参考片的几何外形和机械关节不要照搬，保住刻意设计的突变。按[导演触发表](../../ai-video-director-codex/SKILL.md)读对应技术卡；写提示词先读[一张卡](../../ai-video-director-codex/references/3_分镜/写提示词_一张卡.md)和实际渠道页。
 
+使用可灵时读[可灵实操](../../ai-video-director-codex/references/3_分镜/Kling.md)。先确定哪一拍必须保住，再选整场描述或分镜稿。
 对每份新写或改动的生成提示词执行下列检查，逐项处理后重扫。再核实际绑定、原话、时长和画面，扫描无法代替看片。
 ```powershell
 python -B "ai-video-director-codex/hooks/prompt_selfcheck_codex.py" scan "正文完整路径"

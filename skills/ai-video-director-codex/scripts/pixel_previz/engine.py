@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """像素预演引擎：纯 Python 渲染透视白模（方盒小人＋相机），不开 Blockout，30 秒整条约 25 秒。
-用法见同目录 例子_陈泽第1抽抢包.py 和 references/3_分镜/选读_白模预演（Blockout）.md「像素预演」。
+用法见同目录 example_bag_snatch.py 和 references/3_分镜/选读_白模预演（Blockout）.md「像素预演」。
 依赖 PIL、numpy（这台机器用 Python 3）。ffmpeg 走 scripts/_ff.py。
 
 你的脚本里写：镜头函数 shotN(tl) -> (三角形列表, (相机位置, 目标点, 焦距mm))，tl＝镜头内时间（秒）；

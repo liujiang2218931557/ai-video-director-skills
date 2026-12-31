@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六酱 · 四次取舍 / Four editing decisions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151d;color:#f2f5f8;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1330px;padding:32px 24px;margin:auto}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:clamp(22px,3vw,34px);margin:0}small,aside{color:#adbdcb;font-size:14px}nav{margin:22px 0 15px}button{color:inherit;font:inherit;font-size:14px;background:#202a36;border:1px solid #41505d;border-radius:6px;padding:8px 15px;cursor:pointer}button[aria-pressed=true],#go{background:#7ee4c8;color:#132a26;font-weight:650}button:focus-visible,button:hover{outline:2px solid #ffbf77}section{background:#06090d;overflow:hidden;border-radius:9px}video{display:block;width:100%;cursor:pointer}section.single{max-width:800px;margin:auto}section.single video{width:200%}section.b video{transform:translateX(-50%)}input{display:block;width:100%;accent-color:#71d5be;margin:14px 0}output{font:14px ui-monospace,monospace;color:#ffbf77}h2{margin:22px 0 6px;font-size:19px}p{margin:0 0 7px;max-width:85ch}aside{border-top:1px solid #374350;padding:14px 0;margin-top:24px}a{color:#7ee4c8}button[data-view]{padding-inline:11px}button#cue{color:#ffbf77}
+</style></head><body><main>
+<header><h1>四次取舍 <small> / Four editing decisions</small></h1><small>六酱　·　24 fps　·　Silent</small></header>
+<nav aria-label="选片 / Take"></nav>
+<section><video muted playsinline preload="auto" aria-label="A/B comparison"></video></section>
+<input type="range" value="0" step="1" min="0" aria-label="Frame">
+<div class="row"><button id="go">播放 / Play</button><button id="prev">−1 F</button><button id="next">+1 F</button><button id="cue">对照帧 / Cue</button><output></output><span style="flex:1"></span><button data-view="0">A + B</button><button data-view="1">A</button><button data-view="2">B</button><button id="rate">1×</button></div>
+<h2></h2><p id="cn"></p><p id="en" lang="en"></p>
+<aside>空格播放，左右键逐帧。画面从各自的起点同步播放。A01、B02 对比两次生成，C01、D04 右侧为发布版。<br>Space to play, arrows to step. A01 and B02 compare takes. C01 and D04 show the published edit on the right. <a href="../takes.md">来源与帧区间 / Sources</a><br>六酱提供的选片对照。视频和预览帧仅供展示，不在代码和文档授权范围内。媒体权利归各权利人。</aside>
+</main>
+<script>
+const takes=[
+ ['a01','爆发夜',230,142,'枪响以后，哪一边能看清钢珠离脸有多近？','两版都躲过了。第二抽让钢珠悬在前景，门框移过去，脸才进入光里。','B holds the pellets in view while the camera travels around the face. The changing doorway lets you judge the gap.'],
+ ['b02','里昂 × 尸兄',240,106,'先看肩膀，再看脸。','第一抽已经露脸。第二抽的肩背跟着踢腿转过来，认出人物和感到这一脚的力量发生在同一拍。','Watch the shoulders. In the second take, the turn reveals the rescuer during the kick.'],
+ ['c01','汤米到 GTA6',184,132,'同一个人挥手，哪一辆车必须刹车？','退到第 113 帧，向前走一帧。左边还在人行道，右边已经站在挡风玻璃正前方。','Step from frame 113 to 114. The driver now faces a man blocking the road. The viewer fills in the walk.'],
+ ['d04','迟到的欢迎会',192,82,'闪回时你想起了一个人，还是两个人的关系？','在第 67 到 130 帧看右边的手。名牌和空椅子被剪掉了，年轻的里昂一直陪在马文身边。','Watch the hands on the right in frames 67–130. B replaces the nameplate and chair with a single shared memory.']
+];
+const q=s=>document.querySelector(s), v=q('video'), slider=q('input');
+let current=takes[0],speed=1;
+function frame(){return Math.min(current[2]-1,Math.floor(v.currentTime*24+0.001))||0}
+function sync(){slider.value=frame();q('output').value='F '+frame()+' / '+(current[2]-1);q('#go').textContent=v.paused?'播放 / Play':'暂停 / Pause'}
+function seek(f){v.pause();v.currentTime=(Math.max(0,Math.min(f,current[2]-1))+0.1)/24;sync()}
+function toggle(){if(!v.paused)return v.pause();if(frame()===current[2]-1)v.currentTime=0;v.play().catch(()=>{})}
+function view(k){q('section').className=k===0?'':k===1?'single':'single b';document.querySelectorAll('[data-view]').forEach(el=>el.setAttribute('aria-pressed',+el.dataset.view===k))}
+function pick(i){v.pause();current=takes[i];v.poster=current[0]+'.jpg';v.src=current[0]+'.mp4';v.load();v.playbackRate=speed;slider.max=current[2]-1;
+document.querySelectorAll('nav button').forEach((el,n)=>el.setAttribute('aria-pressed',n===i));
+q('h2').textContent=current[4];q('#cn').textContent=current[5];q('#en').textContent=current[6];sync()}
+takes.forEach(([key,name],i)=>{const el=document.createElement('button');el.textContent=key.toUpperCase()+'　'+name;el.onclick=()=>pick(i);q('nav').appendChild(el)});
+document.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>view(+el.dataset.view));
+slider.oninput=()=>seek(+slider.value);q('#go').onclick=v.onclick=toggle;q('#prev').onclick=()=>seek(frame()-1);q('#next').onclick=()=>seek(frame()+1);q('#cue').onclick=()=>seek(current[3]);
+q('#rate').onclick=()=>{speed=speed===1?0.5:speed===0.5?0.25:1;v.playbackRate=speed;q('#rate').textContent=speed+'×'};
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key===' '){e.preventDefault();toggle()}else if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(frame()+(e.key==='ArrowRight'?1:-1))}});
+for(const event of ['play','pause','timeupdate','loadedmetadata','seeked','ended'])v.addEventListener(event,sync);
+v.addEventListener('loadeddata',()=>{v.removeAttribute('poster')});
+v.addEventListener('error',()=>{q('#en').textContent='Extract the full ZIP and open docs/takes/index.html in a browser with H.264 support.'});
+function tick(){if(!v.paused)sync();requestAnimationFrame(tick)}view(0);pick(0);tick();
+</script></body></html>

@@ -2,7 +2,7 @@
 ### AI 视频导演 Skill · 短剧与漫剧分镜、镜头衔接、省略剪辑与离线审片工具
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Verified_Plays-55.86M-2f54eb?style=flat-square" alt="55.86M Verified Plays">
+  <img src="https://img.shields.io/badge/Creator_Plays-55.86M-2f54eb?style=flat-square" alt="55.86M Creator Plays">
   <img src="https://img.shields.io/badge/Offline_Checks-Python_%2B_FFmpeg_(0_API)-389e0d?style=flat-square" alt="Offline Checks Python + FFmpeg">
   <img src="https://img.shields.io/badge/Models-Kling_%7C_Seedance_%7C_HappyWan-595959?style=flat-square" alt="Kling Seedance HappyWan">
   <img src="https://img.shields.io/badge/Agents-Codex_%7C_Cursor_%7C_Antigravity-595959?style=flat-square" alt="Codex Cursor Antigravity">
@@ -10,11 +10,13 @@
 
 一套从真实爆款短片生产中沉淀的 AI 视频导演 Agent Skills（标准 `SKILL.md`，包含 4 个模块与 14 个本地 Python / FFmpeg 工具）。面向 **可灵 Kling、即梦 Seedance、HappyWan** 的分镜设计、动势衔接、省略剪辑与帧级审片；适配 **Codex、Cursor、Antigravity** 及任意支持 `SKILL.md` 的 AI 助手。本地文字检查与剪辑校验均无需 API 密钥或模型额度。
 
-**AI video director skills (`SKILL.md`)** backed by **55.86M+ real plays** · Storyboard short dramas and motion comics for Kling, Seedance & HappyWan, catch redundant actions across cuts locally with Python (zero API cost), and inspect shot timing frame by frame with FFmpeg. [English quick start](docs/english.md)
+**AI video director skills (`SKILL.md`)** backed by **55.86M creator plays (rounded)** · Storyboard short dramas and motion comics for Kling, Seedance & HappyWan, catch redundant actions across cuts locally with Python (zero API cost), and inspect shot timing frame by frame with FFmpeg. [English quick start](docs/english.md)
 
 **六酱 × ChatGPT × Gemini（哈基米）** · 人机共创 / Co-created by Liujiang, ChatGPT and Gemini (Hakimi)
 
-## 创作者实战数据 · Verified Creator Reach（2026-12-29）
+[四组实片 A/B 对照](docs/takes.md) · [可灵实操](skills/ai-video-director-codex/references/3_分镜/Kling.md) · [立即试用](#quickstart)
+
+## 创作者实战数据 · Creator Reach（2026-12-29）
 
 | 指标 | 数据 | 口径说明 |
 |:---|:---|:---|
@@ -23,7 +25,7 @@
 | **《里昂收租记》前四集（抖音）** | **5,017,804（501.8 万）** | 第 1 集 `1,170,543` · 第 2 集 `3,092,872` · 第 3 集 `594,266` · 第 4 集 `160,123` |
 | **双平台粉丝合计** | **约 9.35 万** | 抖音约 8.04 万 + B 站 13,107（未跨平台去重） |
 
-<sub>以上为创作者本人公开作品数据，不代表工具包下载量；置顶截图与 12 月 29 日导出分别统计、不重复相加。完整口径与逐集记录见 [docs/reach.md](docs/reach.md)。</sub>
+<sub>抖音导出含 47 条公开、8 条自见。数据由作者汇总，衡量作品触达。置顶截图和四集播放不重复相加。完整口径与逐集记录见 [docs/reach.md](docs/reach.md)。</sub>
 
 <p align="center">
   <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-pinned.png" width="733" alt="六酱的三条抖音置顶作品，从左到右播放量为 312.9 万、756.9 万、838.8 万"></a><br>
@@ -53,11 +55,21 @@
 | 维度 | 传统单镜提示词思路 | 本工具包（导演判断 + 离线校验闭环） |
 |---|---|---|
 | **关注重心** | 单条提示词的画质、光影与镜头词堆砌 | 跨镜头的信息传递、空间站位、动作连贯与观众期待 |
-| **验证方式** | 提交生成后凭体感抽卡试错 | **0 API 费用 Python 本地扫描**（检出动作跨镜重演）+ **FFmpeg 帧级遮罩审片** + 单元测试 |
+| **验证方式** | 提交生成后凭体感抽卡试错 | **Python 本地扫描**（提示疑似动作跨镜重演）+ **FFmpeg 帧级遮罩审片** + 单元测试 |
 | **经验沉淀** | 通用规则或单版本模型语法表 | 绑定真实项目帧级复盘（含保留意外与撤稿案例），按模型换代仍可复用 |
 | **平台耦合** | 常绑定特定 API 网关或单一客户端 | 纯本地文档与开源脚本，适配 Kling / Seedance / HappyWan 及标准 `SKILL.md` 宿主 |
 
-## 实拍案例：从《里昂收租记》里沉淀的剪辑排查
+## 抽卡选片 · 为什么留下这一条？
+
+**同一个人挥手，哪一辆车得刹车？** 左边 CJ 还在人行道上，右边已经挡在车前。观众刚看见他迈步，下一眼就坐到了车里。
+
+[![第六集左边在路边挥手，右边从车内看到拦路的 CJ，点击查看四组实片对照](docs/takes/c01.jpg)](docs/takes.md#c01)
+
+[四组对照与取舍理由](docs/takes.md) · [爆发夜的钢珠](docs/takes.md#a01) · [尸兄的空中转体](docs/takes.md#b02) · [CJ 拦车](docs/takes.md#c01) · [欢迎会的闪回](docs/takes.md#d04)
+
+下载完整仓库或 [Release ZIP](https://github.com/liujiang2218931557/ai-video-director-skills/releases/latest)，解压后打开 `docs/takes/index.html`，可以并排、单看或逐帧比较。四段均为静音实片。通过 Skills CLI 只安装技能时不会附带这组视频。
+
+## 实拍案例 · 《里昂收租记》的剪辑排查
 
 以下问题均来自《里昂收租记》（前四集累计 **5,017,804** 播放）的真实修片记录：
 
@@ -89,12 +101,20 @@ python -X utf8 -B skills/ai-video-director-codex/hooks/prompt_selfcheck_codex.py
 
 | 我想做什么 | 从哪里开始 |
 |---|---|
-| 写可灵 Kling 的动作戏，想保留角色动势 | [快慢、衔接与省略剪辑](skills/ai-video-director-codex/references/3_分镜/镜头手法.md#快慢动势与省略剪辑) |
+| 写可灵 Kling 的动作戏，想保留角色动势 | [可灵整场稿、逐镜稿与补拍](skills/ai-video-director-codex/references/3_分镜/Kling.md) · [动势衔接](skills/ai-video-director-codex/references/3_分镜/镜头手法.md#快慢动势与省略剪辑) |
 | 用即梦 Seedance 写多人分镜，怕站位越切越乱 | [空间底稿和分镜提示词](skills/ai-video-director-codex/references/3_分镜/Seedance.md) |
 | 拿一段自己的故事试分镜 | [按任务选一个入口](skills/video-by-task/SKILL.md) |
 | 检查前后两镜有没有把同一个动作演两遍 | [运行本地检查](#quickstart) |
 | 看片时感觉切太快，想找出哪一拍没看清 | [遮住结果，检查切点](docs/cut.md) |
 | 改一版已经剪好的片子，保住选定的表演和原声 | [接着上一版改](skills/ai-video-director-codex/references/4_剪辑/接着上一版改.md) |
+
+## 可灵 Kling · 从整场描述到逐镜补拍
+
+同一个故事，父亲伸手等孩子扑进怀里，孩子却绕过他去抱狗。哪一帧让狗出现，决定观众是跟着父亲猜错，还是先替他尴尬。
+
+[可灵实操指南](skills/ai-video-director-codex/references/3_分镜/Kling.md) · [整场许愿稿](skills/ai-video-director-codex/examples/kling-scene.txt) · [三镜分镜稿](skills/ai-video-director-codex/examples/kling-shots.txt)
+
+这两份是可离线检查的文字示例，未调用生成服务。投稿、生成及付费须按所在平台实际条件另行确认。
 
 ## 让 AI 助手试一次
 
@@ -137,7 +157,7 @@ python -B skills/ai-video-director-codex/scripts/first_view.py source.mp4 before
 <details>
 <summary>环境要求、安全边界与脚本须知（点击展开）</summary>
 
-- 本包不附带模型、账号、工程、字体、视频、音轨或第三方平台权益。请仅对有权处理的素材操作，并输出到新路径。
+- 仓库仅附四段选片对照及预览图，不提供完整原片、工程、音轨、字体、模型、账号或第三方平台权益。请仅对有权处理的素材操作，并输出到新路径。
 - Windows 是主要验证环境。临时配音依赖 Windows 本地语音。历史工具 `codex_img.py` 需要单独安装和登录 Codex CLI，可能上传输入并消耗额度；检查器与测试均不调用它。
 - Blender 及渠道命令行工具自行安装。示例中的文件名、模型表现和时长来自特定创作环境，按当前界面复核。文中创作者指当前导演，案例里的历史选择只作对照。
 - 发布脚本只生成本地文件。字幕字体目录可设 `DIRECTOR_FONTS`。旋转水印依赖自备可信的 `wm_orbit.py`，目录用 `DIRECTOR_WM_DIR` 指定，标志图用 `DIRECTOR_LOGO` 指定，默认示例关闭水印。不要运行来源不明的插件或直接对唯一原件试剪。
@@ -152,7 +172,7 @@ python -B skills/ai-video-director-codex/scripts/first_view.py source.mp4 before
 python -X utf8 -B -m unittest discover -s tests -v
 ~~~
 
-安装 FFmpeg、ffprobe 后 5 项测试全部运行验证（未安装时首看截断测试自动跳过）。欢迎提交最小复现，尤其是程序误报但你认为该保留的剪法。
+安装 FFmpeg、ffprobe 后可运行全部 7 项测试（未安装时首看截断测试自动跳过）。欢迎提交最小复现，尤其是程序误报但你认为该保留的剪法。
 
 ## 这套工具是怎么一起做出来的
 
@@ -171,6 +191,6 @@ python -X utf8 -B -m unittest discover -s tests -v
 | 程序代码、脚本、测试、配置示例、钩子和文档中的可执行代码块 | [GNU GPL 第 3 版](LICENSE)（仅此版本，`GPL-3.0-only`） |
 | 原创文档，包括 README 和各模块 SKILL.md 中的原创文字 | [知识共享 署名-相同方式共享 4.0 国际](LICENSES/CC-BY-SA-4.0.txt)（`CC-BY-SA-4.0`） |
 
-[主页截图](docs/douyin-profile.png)与[作品封面截图](docs/douyin-pinned.png)仅用于展示创作者作品，均不在上述两项许可范围内，相关权利归各自权利人。
+[主页截图](docs/douyin-profile.png)与[作品封面截图](docs/douyin-pinned.png)以及 [四段静音对照及其预览帧](docs/takes.md) 仅供展示与选片分析，均不在上述两项许可范围内，相关权利归各自权利人。
 
-以上许可仅覆盖作者有权授权的内容。许可协议文本沿用各自条款。案例提及的第三方作品、角色、名称、标志、引用片段、软件、字体、模型和媒体素材均保留各自权利。仓库未提供项目视频、服务凭据或第三方模型访问权限。
+以上许可仅覆盖作者有权授权的内容。许可协议文本沿用各自条款。案例提及的第三方作品、角色、名称、标志、引用片段、软件、字体、模型和媒体素材均保留各自权利。仓库未提供完整原片、服务凭据或第三方模型访问权限。

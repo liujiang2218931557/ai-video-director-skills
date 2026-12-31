@@ -83,11 +83,11 @@ def route(text):
     src = re.split(r"[，,]", note.group(1), 1)[0] if note else text
     happy = re.search(r"happy[\s_-]*(?:wan|one)|快乐马",src,re.I)
     seed = re.search(r"seedance|豆包|即梦",src,re.I)
-    if happy and seed:
-        return "待确认"
-    if happy: return "Happy One"
-    if seed: return "Seedance"
-    return "待确认"
+    kling = re.search(r"可灵(?!活)|(?<![a-z])kling(?![a-z])", src, re.I)
+    routes = [name for name, match in (
+        ("Happy One", happy), ("Seedance", seed), ("Kling", kling)
+    ) if match]
+    return routes[0] if len(routes) == 1 else "待确认"
 
 def details(text):
     # Only assert explicit syntax. No inference about what is in a file or on screen.
@@ -409,22 +409,28 @@ def scan(text):
     text, labels = normalize(text)
     errors,notes,n=_details(text)
     label=route(text)
-    result=[f"文本检查｜{label}｜{n} 镜。未核图、音频、实际出片或采用状态。"]
+    scene = (not n and label == "Kling" and
+             re.search(r"(?m)^\s*稿型[：:]\s*许愿(?:式|稿)", text) and
+             not re.search(r"(?m)^\s*镜头\s*[0-9一二三四五六七八九十]", text))
+    scope = "整场描述，未核逐镜时间" if scene else f"{n} 镜"
+    result=[f"文本检查｜{label}｜{scope}。未核图、音频、实际出片或采用状态。"]
     if labels:
         result.append("旧稿镜号换算，仅供核对：" + "、".join(f"{k}={v}" for k,v in labels.items()))
     result += ["[修正] "+e for e in errors]
-    result += ["[复看] "+e for e in notes]
+    result += ["[复看] "+e for e in notes if not (scene and e.startswith("未识别镜头标题"))]
     focus = first_look(text, labels)
     if focus: result.append(focus)
     result.extend(motion_checks(text, labels))
     advice=legacy(text).strip()
     if advice: result.append(advice)
-    if not n and re.search(r'许愿式|许愿稿', text) and re.search(r'可灵|Kling', text, re.I):
+    if not n and label == "Kling" and re.search(r"许愿式|许愿稿", text):
         result.append("可灵许愿稿若有意不分镜，人工核走位、谁先动、关键变化和省略两端，别为静态检查补满秒表。")
     if label=="Seedance":
         result.append("按当前入口核空间底稿、实际接缝与编号。豆包网页核固定首句、第二行整数时长和比例、实传总数与音色。")
     elif label=="Happy One":
         result.append("按实传板核起势和格号，对位格不重演，连格只演一次，标清格外补镜。独立跨批景别差两档，台词按实长，勿凑时长。")
+    elif label=="Kling":
+        result.append("可灵核对实际绑定的参考与输入模式。首帧是谁的视角？关键动作和回应是否都能看清？续接时检查动作是否重演。")
     elif label=="待确认":
         result.append("未确认路线，只做共通检查。可在说明写明模型。")
     return "\n".join(result)+"\n"
