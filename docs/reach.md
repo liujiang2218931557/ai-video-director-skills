@@ -22,7 +22,7 @@
 
 可对照[第三集剪辑复盘](../skills/leon-rent/references/edit.md)和[第四集动作分析](../skills/leon-rent/references/happywan-walk.md)。这些制作经验逐步沉淀到本工具包里。不同作品用到的工具和版本各有差异，无法用总播放量推断工具提升了多少播放。
 
-原始后台表格不公开。以上为作者汇总，未经平台独立背书。仓库使用情况可另查 [Releases](https://github.com/liujiang2218931557/ai-video-director-kit/releases) 和 [Issues](https://github.com/liujiang2218931557/ai-video-director-kit/issues)。
+原始后台表格不公开。以上为作者汇总，未经平台独立背书。仓库使用情况可另查 [Releases](https://github.com/liujiang2218931557/ai-video-director-skills/releases) 和 [Issues](https://github.com/liujiang2218931557/ai-video-director-skills/issues)。
 
 [返回项目首页](../README.md)
 

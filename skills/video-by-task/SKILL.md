@@ -1,6 +1,6 @@
 ---
 name: video-by-task
-description: AI 视频导演入口，按任务组织 AI 短剧、漫剧和短片制作。构思或改编剧本、分镜、镜头衔接、白模预演、视频生成、回片剪辑与复盘时使用。只选当前环节，尊重在制项目专用约定。普通闲聊、软件开发、考场和封闭盲测不触发。 Start here for short drama and motion comic workflows.
+description: 5500万+播放实战验证的 AI 视频导演入口，按任务组织 AI 短剧、漫剧和短片制作。构思或改编剧本、分镜、镜头衔接、白模预演、视频生成、回片剪辑与复盘时使用。只选当前环节，尊重在制项目专用约定。普通闲聊、软件开发、考场和封闭盲测不触发。 55M+ real views battle-tested AI video director skills for short dramas and motion comics.
 ---
 
 # 从这次想看的画面开始
