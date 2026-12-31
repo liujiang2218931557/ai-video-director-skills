@@ -1,17 +1,27 @@
 # AI Video Director Kit
 ### 六酱的 AI 短片与漫剧导演工具箱
 
+<p align="center">
+  <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-pinned.png" width="733" alt="六酱的三条抖音置顶作品，从左到右播放量为 312.9 万、756.9 万、838.8 万"></a><br>
+  <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-profile.png" width="390" alt="六酱的抖音主页，粉丝 8.1 万，获赞 198.4 万"></a>
+</p>
+
+<p align="center"><strong>Douyin · 3.129M / 7.569M / 8.388M plays</strong> · 81K followers · 1.984M likes<br>
+<sub>抖音主页原图裁切 · 2026-12-31 收到 · 播放量按左至右排列</sub></p>
+
+**看六酱的成片 · Watch the work**　[抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
+
 从分镜到成片，帮你判断哪一拍值得等、哪段动作可以省、切到下一镜时观众已经看懂了什么。四个 Agent Skills，附独立运行的 Python 和 FFmpeg 工具。
 
 **Storyboarding, continuity checks and frame-accurate cut review for AI filmmakers.** Chinese-first guides with an [English quick start](docs/english.md).
 
-**看六酱的成片 · Watch the work**　[抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
+### 2026-12-29 · 双平台汇总 · Creator reach
 
 | 作者双平台粉丝 · Followers | 作品播放 · Plays | 《里昂收租记》前四集 · Douyin |
 |:---|:---|:---|
 | **约 9.35 万** · ~93.5K | **55,858,028** · 55.86M | **5,017,804** · 5.02M |
 
-<sub>2026-12-29 · Creator reach only. 抖音 55 条导出作品含 8 条自见，加 B 站历史累计。粉丝未去重，四集播放已包含在总数里。[统计口径与逐集数据](docs/reach.md)</sub>
+<sub>抖音 55 条导出作品含 8 条自见，加 B 站历史累计。粉丝未去重，置顶截图及四集数据不另加。[统计口径与逐集数据](docs/reach.md)</sub>
 
 [下载工具包 · Download](https://github.com/liujiang2218931557/ai-video-director-kit/releases/latest)　·　[一分钟试用](#quickstart)　·　[English](docs/english.md)　·　[反馈与复现](https://github.com/liujiang2218931557/ai-video-director-kit/issues/new/choose)
 
@@ -79,4 +89,4 @@ python -X utf8 -B -m unittest discover -s tests -v
 
 ## 授权
 
-[代码及配置 GPL-3.0-only](LICENSES/GPL-3.0-only.txt) · [原创文字 CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt)。署名六酱。具体范围见 [LICENSE](LICENSE)。随附的第三方作品名称仅作案例识别，授权不涵盖第三方角色、标志、模型或素材。
+[代码及配置 GPL-3.0-only](LICENSES/GPL-3.0-only.txt) · [原创文字 CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt)。署名六酱。具体范围见 [LICENSE](LICENSE)。主页截图与封面仅供作品展示，不包含在上述授权中。随附的第三方作品名称仅作案例识别，授权不涵盖第三方角色、标志、模型或素材。

@@ -4,6 +4,8 @@
 
 **Portfolio** · [抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
 
+[View three pinned videos and profile stats](../README.md) · [How the figures were counted](reach.md)
+
 Liujiang (六酱) maintains this toolkit for AI-assisted short films. The four skill directories hold production guidance and examples in Chinese. Two standalone tools let you test specific claims from a storyboard or a cut without uploading a project.
 
 ## 1. Did the previous shot already finish that action?

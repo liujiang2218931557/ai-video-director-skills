@@ -25,3 +25,11 @@
 原始后台表格不公开。以上为作者汇总，未经平台独立背书。仓库使用情况可另查 [Releases](https://github.com/liujiang2218931557/ai-video-director-kit/releases) 和 [Issues](https://github.com/liujiang2218931557/ai-video-director-kit/issues)。
 
 [返回项目首页](../README.md)
+
+## 抖音主页截图 · Douyin profile
+
+[主页数据](douyin-profile.png) · [三条置顶作品](douyin-pinned.png)
+
+2026-12-31 收到作者提供的截图，原图未显示统计截止时间。两个区域均从同一张图直接裁出，保留原像素。主页显示粉丝 8.1 万、获赞 198.4 万。置顶作品从左至右的播放量为 312.9 万、756.9 万、838.8 万。截图与 12 月 29 日的导出分别展示，不能相加，也不用于推算精确涨粉数。
+
+Two crops from one creator-supplied screenshot received on 31 December 2026. The capture time is not visible. The profile shows rounded follower and like counts. Play counts appear on the three covers. These figures are separate from the December 29 export and do not measure toolkit adoption.
