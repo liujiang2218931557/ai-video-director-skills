@@ -1,5 +1,7 @@
 # AI Video Director Kit
-### 六酱的 AI 短片与漫剧导演工具箱
+### AI 短片与漫剧导演工具箱
+
+**六酱 × ChatGPT** · 人机共创 / Co-created by Liujiang and ChatGPT
 
 <p align="center">
   <a href="https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO"><img src="docs/douyin-pinned.png" width="733" alt="六酱的三条抖音置顶作品，从左到右播放量为 312.9 万、756.9 万、838.8 万"></a><br>
@@ -86,6 +88,12 @@ python -X utf8 -B -m unittest discover -s tests -v
 ~~~
 
 安装 FFmpeg、ffprobe 后可验证首看截断测试。没有它们时该测试会跳过。欢迎提交最小复现，尤其是程序误报但你认为该保留的剪法。
+
+## 这套工具是怎么一起做出来的
+
+六酱导演、看回片、定取舍，也负责维护仓库。ChatGPT 参与分镜设计和复盘，和六酱一起把改片经验写成 Skill。Claude 参与了早期创作和案例整理，Codex 参与了脚本开发、测试和开源打包。
+
+比如[对峙那一刀](docs/cut.md)，六酱看完第一版，连双方已经开始对峙都没看出来。后来我们让一个人先抬手，等观众想看对手怎么接，再切过去。这次留下来的经验是剪片时多问一句「切之前，观众已经在等谁了？」
 
 ## 授权
 

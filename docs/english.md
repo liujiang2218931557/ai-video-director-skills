@@ -1,5 +1,7 @@
 # AI Video Director Kit
 
+**Co-created by Liujiang (六酱) and ChatGPT**
+
 [Project overview](../README.md) · [Creator reach and sources](reach.md)
 
 **Portfolio** · [抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
@@ -38,4 +40,10 @@ python -X utf8 -B -m unittest discover -s tests -v
 
 The frame test skips when FFmpeg or ffprobe is unavailable. Optional tools for image analysis use the packages in [requirements.txt](../requirements.txt). The separate Windows image helper calls Codex CLI and can send inputs externally. Neither demo calls that helper.
 
-Maintained by 六酱 with assistance from Claude, GPT and Codex. [Licensing](../LICENSE) covers code under GPL-3.0-only and original writing under CC BY-SA 4.0. Third-party works referenced in the case studies retain their respective rights.
+## Creative credits
+
+Liujiang directs the films, reviews each cut, makes the final creative decisions and maintains the repository. ChatGPT helped design shots and turn editing lessons into reusable skills. Claude contributed to early production and case studies. Codex helped implement, test and package the tools.
+
+In [one reverse-shot test](cut.md), the first cut went by before Liujiang could read the standoff. We let one fighter raise a guard first, then cut when the viewer had a reason to look for the other fighter’s response.
+
+[Licensing](../LICENSE) covers code under GPL-3.0-only and original writing under CC BY-SA 4.0. Third-party works referenced in the case studies retain their respective rights.
