@@ -61,4 +61,15 @@ The frame test skips when FFmpeg or ffprobe is unavailable. Optional tools for i
 
 In [one reverse-shot test](cut.md), Liujiang spotted that the cut came before viewers could recognize the standoff. We let one fighter raise a guard first, then cut when the viewer had a reason to look for the other fighter’s response.
 
-[Licensing](../LICENSE) covers code under GPL-3.0-only and original writing under CC BY-SA 4.0. Third-party works referenced in the case studies retain their respective rights.
+## Licensing
+
+Please credit the project maintainer, 六酱 (Liujiang).
+
+| Material | License |
+|---|---|
+| Code, scripts, tests, configuration examples, hooks and executable code blocks in documentation | [GNU GPL version 3 only](../LICENSE) (`GPL-3.0-only`) |
+| Original documentation, including original prose in the README and SKILL.md files | [Creative Commons Attribution-ShareAlike 4.0 International](../LICENSES/CC-BY-SA-4.0.txt) (`CC-BY-SA-4.0`) |
+
+The [profile screenshot](douyin-profile.png) and [video cover screenshot](douyin-pinned.png) are displayed solely to identify the creator’s portfolio. Both are excluded from these licenses. All rights in those images remain with their respective holders.
+
+These licenses apply only to material the licensor is entitled to license. License texts retain their own terms. No rights to third-party franchises, names, characters, logos, excerpts, software, fonts, models or media are granted. The repository includes no project footage, service credentials or access to third-party models.
