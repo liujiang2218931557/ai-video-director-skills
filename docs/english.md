@@ -42,8 +42,10 @@ The frame test skips when FFmpeg or ffprobe is unavailable. Optional tools for i
 
 ## Creative credits
 
-Liujiang directs the films, reviews each cut, makes the final creative decisions and maintains the repository. ChatGPT helped design shots and turn editing lessons into reusable skills. Claude contributed to early production and case studies. Codex helped implement, test and package the tools.
+**Liujiang (六酱)** started and maintains the project. He develops the directing methods, tests them in production and decides which lessons belong in the skills.
 
-In [one reverse-shot test](cut.md), the first cut went by before Liujiang could read the standoff. We let one fighter raise a guard first, then cut when the viewer had a reason to look for the other fighter’s response.
+**ChatGPT** helped design shots, review edits and turn production experience into reusable guidance. **Codex** helped implement, test and package the tools.
+
+In [one reverse-shot test](cut.md), Liujiang spotted that the cut came before viewers could recognize the standoff. We let one fighter raise a guard first, then cut when the viewer had a reason to look for the other fighter’s response.
 
 [Licensing](../LICENSE) covers code under GPL-3.0-only and original writing under CC BY-SA 4.0. Third-party works referenced in the case studies retain their respective rights.
