@@ -1,5 +1,9 @@
 # AI Video Director Kit
-### AI 短片与漫剧导演工具箱
+### AI 视频导演 Skill · 短剧与漫剧分镜、镜头衔接、剪辑复盘
+
+给 Codex 等 AI 助手用的四个 Agent Skills。从剧本拆分镜，为可灵 Kling、即梦 Seedance 和 HappyWan 设计视频提示词，回片后检查动作有没有接上、观众有没有看清。附 Python 和 FFmpeg 离线工具。
+
+**AI video director skills for Codex** · Storyboard short dramas and motion comics, plan camera blocking, check shot continuity and review cuts frame by frame. [English quick start](docs/english.md)
 
 **六酱 × ChatGPT** · 人机共创 / Co-created by Liujiang and ChatGPT
 
@@ -11,11 +15,7 @@
 <p align="center"><strong>Douyin · 3.129M / 7.569M / 8.388M plays</strong> · 81K followers · 1.984M likes<br>
 <sub>抖音主页原图裁切 · 2026-12-31 收到 · 播放量按左至右排列</sub></p>
 
-**看六酱的成片 · Watch the work**　[抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
-
-从分镜到成片，帮你判断哪一拍值得等、哪段动作可以省、切到下一镜时观众已经看懂了什么。四个 Agent Skills，附独立运行的 Python 和 FFmpeg 工具。
-
-**Storyboarding, continuity checks and frame-accurate cut review for AI filmmakers.** Chinese-first guides with an [English quick start](docs/english.md).
+**六酱的作品** · [抖音号 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站「天不生我六酱」](https://space.bilibili.com/414616291) · [数据来源](docs/reach.md)
 
 ### 2026-12-29 · 双平台汇总 · Creator reach
 
@@ -27,10 +27,17 @@
 
 [下载工具包 · Download](https://github.com/liujiang2218931557/ai-video-director-kit/releases/latest)　·　[一分钟试用](#quickstart)　·　[English](docs/english.md)　·　[反馈与复现](https://github.com/liujiang2218931557/ai-video-director-kit/issues/new/choose)
 
+## 《里昂收租记》里遇到的两个剪辑问题
+
+- [第三集 · 甩镜里多出一个人](skills/leon-rent/references/edit.md)。开头画里的人跟着喊，六酱觉得好笑就留下。后面甩镜时同一个人出现两次，才剪掉第 252–257 帧。能把观众逗笑的意外和让人认错位置的穿帮，处理方法不同。
+- [第四集 · 12 个切点都对，提包的人怎么还在滑？](skills/leon-rent/references/happywan-walk.md) 码头试拍的切点与参考最多差一帧。盯着鞋底和地上一条缝看，脚踩实之后那条缝还在走。这个段落最后撤了，排查方法留给下一条片子。
+
 ## 从你正在做的事开始
 
 | 我想做什么 | 从哪里开始 |
 |---|---|
+| 写可灵 Kling 的动作戏，想保留角色动势 | [快慢、衔接与省略剪辑](skills/ai-video-director-codex/references/3_分镜/镜头手法.md#快慢动势与省略剪辑) |
+| 用即梦 Seedance 写多人分镜，怕站位越切越乱 | [空间底稿和分镜提示词](skills/ai-video-director-codex/references/3_分镜/Seedance.md) |
 | 拿一段自己的故事试分镜 | [按任务选一个入口](skills/video-by-task/SKILL.md) |
 | 检查前后两镜有没有把同一个动作演两遍 | [运行本地检查](#quickstart) |
 | 看片时感觉切太快，想找出哪一拍没看清 | [遮住结果，检查切点](docs/cut.md) |
@@ -54,7 +61,18 @@ python -X utf8 -B skills/ai-video-director-codex/hooks/prompt_selfcheck_codex.py
 
 > 用 video-by-task 看 examples/continuity.txt。一次让观众担心她赶不上，一次让观众好奇她在拦谁。两版分别说清楚你省了哪段、把时间留给了谁。只讨论文本，不生成视频。
 
-### 长期安装
+### 安装到 Codex 项目
+
+可选用 [Vercel Skills CLI](https://github.com/vercel-labs/skills) 和 Node.js 22.20+。在新的项目目录中执行第一行查看四个模块。第二行会把模块复制到当前项目，遇到同名技能请先备份。只想本地跑上面的 Python 示例可以跳过安装。
+
+~~~sh
+npx skills@1.13.1 add liujiang2218931557/ai-video-director-kit --list
+npx skills@1.13.1 add liujiang2218931557/ai-video-director-kit -a codex -p --skill "*" --copy
+~~~
+
+安装后从 `$video-by-task` 开始，具体技术问题可点名 `$ai-video-director-codex`。CLI 需要联网获取工具和仓库。试用不必提交生成任务。
+
+### 手动安装
 
 从以下目录中选择需要的模块，保留目录名和相邻关系，复制到宿主支持的技能目录。用前备份旧版。也可让能读本地文件的助手从对应 SKILL.md 开始。示例命令中以 ai-video-director-codex/ 开头的路径从 skills/ 目录运行，以 scripts/ 或 hooks/ 开头的路径从导演模块目录运行。
 

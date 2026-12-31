@@ -1,6 +1,6 @@
 # Creator reach · 创作者数据
 
-**六酱的作品 · Portfolio**　[抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
+**Creator portfolio** · [六酱 on Douyin · ID 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [Bilibili · 天不生我六酱](https://space.bilibili.com/414616291)
 
 **2026-12-29** · Snapshot reported by the creator. Douyin counts cover 55 exported posts including eight visibility-restricted posts. Bilibili reports lifetime plays. Accounts and plays can overlap. This measures the creator’s audience. It does not measure software installs, users, or plays attributable to this release.
 

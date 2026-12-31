@@ -1,6 +1,6 @@
 ---
 name: ai-video-director-codex
-description: 创作者的 AI 短片与漫剧工作流。普通项目由 video-by-task 按当前制作环节调用技术卡。用于剧本、拉片、资产任务单、Seedance / 豆包分镜、Happy One（Happy WAN、PixVerse）宫格与配时、续批、审片、手 K 改剪、声音与发布复盘。讨论和文字试排不触发生图、投稿或扣费。分镜智能体软件开发另走工程流程。
+description: AI 视频导演技术 Skill。用于可灵 Kling、即梦 Seedance / 豆包、HappyWan / PixVerse 分镜与视频提示词、镜头语言、角色走位、动势衔接、省略剪辑、白模预演、审片、手 K 改剪、声音与发布复盘。普通项目由 video-by-task 按环节选读。讨论和文字试排不触发生图、投稿或扣费。分镜软件开发另走工程流程。 Use for storyboard design, shot continuity, camera blocking and cut review.
 ---
 
 # AI 视频导演 · Codex

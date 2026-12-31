@@ -4,11 +4,24 @@
 
 [Project overview](../README.md) · [Creator reach and sources](reach.md)
 
-**Portfolio** · [抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [B 站 Bilibili](https://space.bilibili.com/414616291)
+**Creator portfolio** · [六酱 on Douyin · ID 20821991446](https://www.douyin.com/user/MS4wLjABAAAA6FX1EoF6qmqPOjRUXwt_uK-f4NNx8cXQHnolUvZQx3uGEc5ybsJZfwSmZVmvzUxO) · [Bilibili · 天不生我六酱](https://space.bilibili.com/414616291)
 
 [View three pinned videos and profile stats](../README.md) · [How the figures were counted](reach.md)
 
 Liujiang (六酱) maintains this toolkit for AI-assisted short films. The four skill directories hold production guidance and examples in Chinese. Two standalone tools let you test specific claims from a storyboard or a cut without uploading a project.
+
+## Install the four Agent Skills for Codex
+
+Use [Vercel Skills CLI](https://github.com/vercel-labs/skills) with Node.js 22.20+ from a new project directory. The first command lists the modules. The second copies them into the project. Back up any existing skills with matching names. Skip this step to use the two offline tools from the downloaded repository.
+
+~~~sh
+npx skills@1.13.1 add liujiang2218931557/ai-video-director-kit --list
+npx skills@1.13.1 add liujiang2218931557/ai-video-director-kit -a codex -p --skill "*" --copy
+~~~
+
+Start with `$video-by-task`. For Kling or Seedance storyboard prompts, shot continuity and editorial decisions, use `$ai-video-director-codex`. The production guides are in Chinese. Rendering requires a separate video service.
+
+[Episode 4 production notes](../skills/leon-rent/references/happywan-walk.md) show how a rejected take matched twelve reference cuts within a frame, yet still showed foot sliding. The director checked the planted foot against a seam in the pavement. A timing check alone would have missed it.
 
 ## 1. Did the previous shot already finish that action?
 
@@ -30,7 +43,7 @@ python -B skills/ai-video-director-codex/scripts/first_view.py source.mp4 before
 
 Only frames 72 through 143 are shown, using zero-based indexing. Watch this extract before seeing the reveal. In the [cut study](cut.md), the dark fighter raises a guard. The reverse shot starts before the white fighter responds. The timing of the charge stays the same in both versions.
 
-## Install and test
+## Manual setup and tests
 
 Open the repo with a local agent and point it at [video-by-task](../skills/video-by-task/SKILL.md). To install permanently, copy the directories inside skills to your host’s skill directory, keeping them as siblings. The director module and router work together. Story cases and the episodic case study are optional. Back up existing names first. No hooks are installed automatically.
 

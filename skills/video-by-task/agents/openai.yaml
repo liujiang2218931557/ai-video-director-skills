@@ -1,4 +1,4 @@
 interface:
-  display_name: "创作者的视频创作与制作"
-  short_description: "跨项目按任务选读，聊创意先看画面，做片再核对原件、镜头与交付"
+  display_name: "AI 视频导演 · 短剧与漫剧"
+  short_description: "从剧本到分镜、可灵和 Seedance 提示词，再到镜头衔接与剪辑复盘"
   default_prompt: "用 $video-by-task 接这次视频任务，保留拍板内容，只查当前环节。"
