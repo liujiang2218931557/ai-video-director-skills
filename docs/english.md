@@ -30,10 +30,20 @@
 
 | Area | Typical Prompt-Only Video Skills | AI Video Director Skills |
 |---|---|---|
+| **Core moat** | Model-specific syntax templates that expire every 6 months | **Model-agnostic directing first principles** derived from viewer expectation & visual causality |
 | **Battle-tested proof** | Unverified prompt collections | **55.86M+ real plays** (top single **8.388M**, serialized ep up to **3.09M**), with frame-level postmortems |
 | **Editing craft** | Single-clip keyword stuffing | Fixes real AI video failures: redundant actions across cuts, ghost duplicates (frames 252–257), foot sliding, premature reverse shots |
 | **Executable local checks** | Markdown only — burn credits to test | **0 API cost Python continuity scanner** + **FFmpeg frame-accurate cut auditor** + 5 unit tests |
 | **Model & agent freedom** | Often locked to one paid API gateway | Built for **Kling, Seedance & HappyWan**; standard `SKILL.md` for **Codex, Cursor, Antigravity**, and any Agent Skills host |
+
+## Core Philosophy: 4 Model-Agnostic Directing First Principles
+
+Video models change every few months; memorized keyword recipes go stale fast. What makes this skill durable is a compact set of directing axioms encoded in [SKILL.md](../skills/ai-video-director-codex/SKILL.md) and enforced by offline tools:
+
+1. **Two Root Axioms**: *"The video model only sees the inputs you pass this time; the viewer only knows what the current visuals and audio have revealed."* Instead of memorizing 200 fragile "never do X" bans, diagnose any new model failure from these two roots.
+2. **Hide the Reveal Before Locking the Cut**: Before finalizing timing, mask the next beat (`first_view.py`) and watch only the preceding frames—ask whether the viewer already has a reason to anticipate what comes next.
+3. **The Real Rule of Ellipsis Editing**: *"Skip the process only when the viewer can fill it in AND isn't waiting to see it; if the viewer can predict the outcome yet wants to witness it happen, keep it."*
+4. **Forward Pass for Drop-Offs, Backward Pass for Setup, Preserve Momentum Across Cuts**: Read forward to spot the first beat where attention stalls; trace backward from the payoff to verify the setup shot exists; carry physical momentum across edits—and if you break it, know what comedic or dramatic effect you traded for.
 
 ## Install the four Agent Skills (Codex / Cursor / Antigravity / Any `SKILL.md` Host)
 
